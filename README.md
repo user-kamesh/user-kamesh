@@ -1,6 +1,19 @@
 <div align="center">
 
-![Kamesh Purushothaman — Animated GitHub Profile](./assets/hero-banner.svg)
+<!-- Animated Blue Wave Header -->
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,45:0EA5E9,100:6366F1&height=215&section=header&text=Kamesh%20Purushothaman&fontSize=40&fontColor=F8FAFC&fontAlignY=38&desc=2nd%20Year%20B.Tech%20IT%20%E2%80%A2%20Anna%20University%2C%20Chennai&descAlignY=60&descSize=16&animation=fadeIn"
+  alt="Kamesh Purushothaman Header"
+  width="100%"
+/>
+
+<!-- Animated Typing Tagline -->
+<a href="https://github.com/user-kamesh">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=42&lines=2nd+Year+B.Tech+IT+%40+Anna+University%2C+Chennai;Skilled+in+C%2C+C%2B%2B%2C+HTML%2C+CSS+%26+JavaScript;Languages+Known%3A+English+(Fluent);Learning%2C+Building+%26+Tracking+Daily+Streaks"
+    alt="Typing Animation"
+  />
+</a>
 
 <br />
 
@@ -14,13 +27,24 @@
 
 ---
 
-## Skills, Academics & Languages
+## About Me
+
+```cpp
+struct DeveloperProfile {
+  const char* name       = "Kamesh Purushothaman";
+  const char* university = "Anna University, Chennai";
+  const char* degree     = "B.Tech Information Technology (2nd Year)";
+  const char* language   = "English";
+  const char* skills[5]  = { "C", "C++", "HTML", "CSS", "JavaScript" };
+  const char* email      = "pmkamesh@gmail.com";
+};
+```
+
+---
+
+## Technical Skills, Academics & Languages
 
 <div align="center">
-
-![Technical Stack & Academic Overview](./assets/tech-stack.svg)
-
-<br />
 
 ![C](https://img.shields.io/badge/C-0F172A?style=for-the-badge&logo=c&logoColor=38BDF8)
 ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
@@ -30,6 +54,15 @@
 ![English](https://img.shields.io/badge/English-Fluent-0EA5E9?style=for-the-badge)
 
 </div>
+
+<br />
+
+| Area | Details |
+| :--- | :--- |
+| **Education** | **B.Tech Information Technology** *(2nd Year — Pursuing)* at **Anna University, Chennai** |
+| **Core Programming** | **C** *(Pointers, Memory, File I/O)* &bull; **C++** *(OOP, STL, Data Structures)* |
+| **Web Development** | **HTML5** *(Semantic Markup)* &bull; **CSS3** *(Grid, Flexbox, Animations)* &bull; **JavaScript** *(DOM, Events, APIs)* |
+| **Languages Known** | **English** *(Fluent — Technical & Professional Communication)* |
 
 ---
 
@@ -67,19 +100,12 @@
   />
 </a>
 
-<!-- Optional: Enable in Actions tab ("Generate Contribution Snake") then uncomment below:
-![Contribution Snake Calendar](https://raw.githubusercontent.com/user-kamesh/user-kamesh/output/github-contribution-grid-snake-dark.svg)
--->
-
 </div>
 
 ---
 
-## Education & Connect
+## Connect
 
-- **Education:** **B.Tech in Information Technology** *(2nd Year — Pursuing)* at **Anna University, Chennai**
-- **Skills:** C, C++, HTML, CSS, JavaScript
-- **Languages Known:** English
 - **Portfolio & Contact:** [user-kamesh.github.io/#contact](https://user-kamesh.github.io/#contact)
 - **Email:** [pmkamesh@gmail.com](mailto:pmkamesh@gmail.com)
 - **LinkedIn:** [linkedin.com/in/kamesh-purushothaman-1b2027381](https://www.linkedin.com/in/kamesh-purushothaman-1b2027381/)
@@ -87,6 +113,11 @@
 
 <div align="center">
 
-![Animated Wave Footer](./assets/footer-wave.svg)
+<!-- Animated Blue Wave Footer -->
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,55:0EA5E9,100:050811&height=110&section=footer"
+  alt="Footer Wave"
+  width="100%"
+/>
 
 </div>
