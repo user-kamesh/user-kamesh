@@ -99,13 +99,6 @@ struct DeveloperProfile {
 <br /><br />
 
 <!-- Animated Activity Graph -->
-<a href="https://github.com/user-kamesh">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=user-kamesh&bg_color=020617&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&area_color=0369A1&hide_border=false&border_color=0EA5E9&custom_title=Contribution%20Activity%20Graph"
-    alt="Kamesh Purushothaman GitHub Activity Graph"
-    width="95%"
-  />
-</a>
 
 </div>
 
