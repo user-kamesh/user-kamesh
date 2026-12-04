@@ -1,32 +1,3 @@
-<div align="center">
-
-<!-- Animated Blue & Black Wave Header -->
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:0369A1,70:0EA5E9,100:000000&height=230&section=header&text=Kamesh%20Purushothaman&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=B.Tech%20Information%20Technology%20%E2%80%A2%20Anna%20University%2C%20Chennai&descAlignY=60&descSize=16&animation=twinkling"
-  alt="Kamesh Purushothaman — Blue and Black Animated Header"
-  width="100%"
-/>
-
-<!-- Animated Hero Role & Stack Tagline -->
-<a href="https://github.com/user-kamesh">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=800&height=46&lines=2nd+Year+B.Tech+IT+%40+Anna+University%2C+Chennai;Systems+%26+Web+Developer+%E2%80%A2+C+%7C+C%2B%2B+%7C+HTML5+%7C+CSS3+%7C+JS;Focused+on+DSA%2C+OOP+%26+Responsive+Web+Interfaces;Open+to+Projects%2C+Internships+%26+Collaborations"
-    alt="Animated Role Tagline"
-  />
-</a>
-
-<br />
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://user-kamesh.github.io/)
-[![Contact](https://img.shields.io/badge/Contact-Get%20In%20Touch-0284C7?style=for-the-badge&logo=minutemailer&logoColor=white)](https://user-kamesh.github.io/#contact)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kamesh%20Purushothaman-020617?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/kamesh-purushothaman-1b2027381/)
-[![Email](https://img.shields.io/badge/Gmail-pmkamesh%40gmail.com-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:pmkamesh@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=user-kamesh&style=for-the-badge&color=0EA5E9&label=PROFILE%20VIEWS)
-
-</div>
-
----
-
 ## About Me
 
 > Second-year **B.Tech Information Technology** undergraduate at **Anna University, Chennai**, building a strong foundation in systems programming, data structures, and modern front-end web development. Driven by clean architecture, continuous learning, and solving real-world problems through code.
@@ -110,7 +81,12 @@ struct DeveloperProfile {
   src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&height=36&lines=Thanks+for+visiting+my+profile+%E2%80%94+let's+build+something+great!"
   alt="Animated Sign-off"
 />
-
+<br>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://user-kamesh.github.io/)
+[![Contact](https://img.shields.io/badge/Contact-Get%20In%20Touch-0284C7?style=for-the-badge&logo=minutemailer&logoColor=white)](https://user-kamesh.github.io/#contact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kamesh%20Purushothaman-020617?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/kamesh-purushothaman-1b2027381/)
+[![Email](https://img.shields.io/badge/Gmail-pmkamesh%40gmail.com-020617?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:pmkamesh@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=user-kamesh&style=for-the-badge&color=0EA5E9&label=PROFILE%20VIEWS)
 <!-- Animated Blue & Black Wave Footer -->
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:0369A1,70:0EA5E9,100:000000&height=120&section=footer&animation=twinkling"
