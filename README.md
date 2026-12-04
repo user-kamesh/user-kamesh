@@ -1,13 +1,14 @@
 <div align="center">
 
-![Kamesh Purushothaman — Developer Banner](./assets/hero-banner.svg)
+![Kamesh Purushothaman — Animated GitHub Profile](./assets/hero-banner.svg)
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kamesh%20Purushothaman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamesh-purushothaman-1b2027381/)
-[![Email](https://img.shields.io/badge/Gmail-pmkamesh%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pmkamesh@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-user--kamesh-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/user-kamesh)
-![Profile Views](https://komarev.com/ghpvc/?username=user-kamesh&style=for-the-badge&color=38bdf8&label=PROFILE%20VIEWS)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://user-kamesh.github.io/)
+[![Contact](https://img.shields.io/badge/Contact-Get%20In%20Touch-6366F1?style=for-the-badge&logo=minutemailer&logoColor=white)](https://user-kamesh.github.io/#contact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kamesh%20Purushothaman-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/kamesh-purushothaman-1b2027381/)
+[![Email](https://img.shields.io/badge/Gmail-pmkamesh%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:pmkamesh@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=user-kamesh&style=for-the-badge&color=0EA5E9&label=PROFILE%20VIEWS)
 
 </div>
 
@@ -21,93 +22,65 @@
 
 <br />
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![English](https://img.shields.io/badge/Language-English%20(Fluent)-10B981?style=for-the-badge)
+![C](https://img.shields.io/badge/C-0F172A?style=for-the-badge&logo=c&logoColor=38BDF8)
+![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
+![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=for-the-badge&logo=html5&logoColor=38BDF8)
+![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=for-the-badge&logo=css3&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=38BDF8)
+![English](https://img.shields.io/badge/English-Fluent-0EA5E9?style=for-the-badge)
 
 </div>
 
 ---
 
-## Daily Checking Streaks & Contribution Calendar
+## Daily Checking Streaks & GitHub Contribution Calendar
 
 <div align="center">
 
-<!-- Live GitHub Daily Streak Counter -->
+<!-- Live GitHub Daily Streak Stats (Blue Theme) -->
 <a href="https://github.com/user-kamesh">
   <img
-    src="https://streak-stats.demolab.com?user=user-kamesh&hide_border=true&background=0B1326&stroke=1E293B&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC"
-    alt="Kamesh Purushothaman GitHub Daily Streak Stats"
+    src="https://streak-stats.demolab.com?user=user-kamesh&background=0B1326&border=1E293B&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B"
+    alt="Kamesh Purushothaman Daily GitHub Streak"
   />
 </a>
 
 <br /><br />
 
-<!-- 52-Week Daily Contribution Calendar Heatmap -->
-<picture>
+<!-- 52-Week GitHub Daily Contribution Calendar (Blue Theme) -->
+<a href="https://github.com/user-kamesh">
   <img
     src="https://ghchart.rshah.org/38bdf8/user-kamesh"
-    alt="Kamesh Purushothaman Daily GitHub Contribution Calendar"
-    width="100%"
-  />
-</picture>
-
-<br /><br />
-
-<!-- 31-Day Animated Daily Activity Graph -->
-<a href="https://github.com/user-kamesh">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=user-kamesh&bg_color=0B1326&color=94A3B8&line=38BDF8&point=34D399&area=true&area_color=38BDF8&hide_border=true&custom_title=Daily%20Checking%20%26%20Coding%20Activity"
-    alt="Daily Checking and Coding Activity Graph"
+    alt="Kamesh Purushothaman GitHub Contribution Calendar"
     width="100%"
   />
 </a>
 
-<!-- Optional: Uncomment after running the Snake GitHub Action in Actions tab
-![Contribution Snake Animation](https://raw.githubusercontent.com/user-kamesh/user-kamesh/output/github-contribution-grid-snake-dark.svg)
+<br /><br />
+
+<!-- Daily Checking & Commit Activity Graph (Blue Theme) -->
+<a href="https://github.com/user-kamesh">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=user-kamesh&bg_color=0B1326&color=94A3B8&line=38BDF8&point=818CF8&area=true&area_color=38BDF8&border_color=1E293B&custom_title=Daily%20Checking%20%26%20Contribution%20Activity"
+    alt="Daily Checking & Contribution Activity Graph"
+    width="100%"
+  />
+</a>
+
+<!-- Optional: Enable in Actions tab ("Generate Contribution Snake") then uncomment below:
+![Contribution Snake Calendar](https://raw.githubusercontent.com/user-kamesh/user-kamesh/output/github-contribution-grid-snake-dark.svg)
 -->
 
 </div>
 
 ---
 
-## GitHub Analytics
+## Education & Connect
 
-<div align="center">
-
-<a href="https://github.com/user-kamesh">
-  <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api?username=user-kamesh&show_icons=true&hide_border=true&bg_color=0B1326&title_color=38BDF8&icon_color=34D399&text_color=CBD5E1"
-    alt="Kamesh GitHub Stats"
-  />
-</a>
-<a href="https://github.com/user-kamesh">
-  <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=user-kamesh&layout=compact&hide_border=true&bg_color=0B1326&title_color=38BDF8&text_color=CBD5E1"
-    alt="Kamesh Top Languages"
-  />
-</a>
-
-</div>
-
----
-
-## Education & Focus
-
-- **Degree:** B.Tech in Information Technology *(2nd Year — Currently Pursuing)*
-- **Institution:** **Anna University, Chennai**
-- **Focus Areas:** Systems programming & problem solving in **C / C++**, interactive web interfaces with **HTML / CSS / JavaScript**, and daily coding consistency on GitHub.
-- **Languages Known:** **English**
-
----
-
-## Connect
-
+- **Education:** **B.Tech in Information Technology** *(2nd Year — Pursuing)* at **Anna University, Chennai**
+- **Skills:** C, C++, HTML, CSS, JavaScript
+- **Languages Known:** English
+- **Portfolio & Contact:** [user-kamesh.github.io/#contact](https://user-kamesh.github.io/#contact)
 - **Email:** [pmkamesh@gmail.com](mailto:pmkamesh@gmail.com)
 - **LinkedIn:** [linkedin.com/in/kamesh-purushothaman-1b2027381](https://www.linkedin.com/in/kamesh-purushothaman-1b2027381/)
 - **GitHub:** [github.com/user-kamesh](https://github.com/user-kamesh)
