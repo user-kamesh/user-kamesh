@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center"> 
 
 <!-- Animated Blue & Black Wave Header -->
 <img
