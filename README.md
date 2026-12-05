@@ -81,29 +81,10 @@ struct DeveloperProfile {
 | **Core Programming** | **C** *(Pointers, Dynamic Memory, File I/O)* &bull; **C++** *(OOP, STL, Data Structures & Algorithms)* |
 | **Web Engineering** | **HTML5** *(Semantic & Accessible Markup)* &bull; **CSS3** *(Grid, Flexbox, Responsive UI, Animations)* &bull; **JavaScript** *(DOM Manipulation, Events, Web APIs)* |
 | **Communication** | **English** *(Fluent — Technical Documentation & Team Collaboration)* |
-
----
-
-## GitHub Activity & Consistency
-
-<div align="center">
-
-<!-- Animated Contribution Streak -->
-<a href="https://github.com/user-kamesh">
-  <img
-    src="https://streak-stats.demolab.com?user=user-kamesh&theme=dark&hide_border=false&border=0EA5E9&background=020617&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=F8FAFC&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC"
-    alt="Kamesh Purushothaman GitHub Streak"
-  />
-</a>
-
 <br /><br />
 
-<!-- Animated Activity Graph -->
 
 </div>
-
----
-
 ## Connect & Collaborate
 
 <div align="center">
